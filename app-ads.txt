@@ -1,3 +1,1 @@
-# PLACEHOLDER: replace this file with the exact contents of
-# kikanshathomas/ubersoft-company games/tiny-parcel/store/app-ads.txt
-# (access was refused while this site was built).
+google.com, pub-5470085056941013, DIRECT, f08c47fec0942fa0
